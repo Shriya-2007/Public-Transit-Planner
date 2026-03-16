@@ -1,0 +1,16 @@
+stop_id,stop_name,stop_lat,stop_lon
+1,New Delhi Railway Station,28.6419,77.2194
+2,Connaught Place,28.6315,77.2167
+3,India Gate,28.6129,77.2295
+4,Kashmere Gate,28.6676,77.2281
+5,Rajiv Chowk,28.6328,77.2197
+6,Chandni Chowk,28.6506,77.2300
+7,Lajpat Nagar,28.5700,77.2430
+8,Hauz Khas,28.5431,77.2065
+9,Dwarka Sector 21,28.5527,77.0588
+10,Noida Sector 18,28.5706,77.3210
+11,Saket,28.5244,77.2090
+12,Rohini East,28.7040,77.1310
+13,Janakpuri West,28.6289,77.0827
+14,Vaishali,28.6453,77.3453
+15,IGI Airport T3,28.5562,77.0999
